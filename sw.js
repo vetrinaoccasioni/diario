@@ -1,5 +1,5 @@
 /* Diario Giornaliero Tratte — Service Worker: cache offline di base */
-const CACHE_NAME = 'diario-tratte-v1';
+const CACHE_NAME = 'diario-tratte-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
